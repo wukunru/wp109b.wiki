@@ -3,7 +3,7 @@
 ## 超連結
 
 
-<!DOCTYPE html>
+```<!DOCTYPE html>
 <html>
 <body>
 
@@ -13,4 +13,4 @@
 <img src="img_girl.jpg" >
 
 </body>
-</html>
+</html>```
