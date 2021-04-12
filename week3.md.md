@@ -1,11 +1,11 @@
 # 第三週筆記
 
-```css
+
 
 ## Selectors:
   
   ## 標記()--> tag:
-```html
+```css
 
     p {
       text-align: center;
@@ -14,14 +14,14 @@
 ```
   
   ## 比對(#)--> ip:
-```html
+```css
     #para1 {
       text-align: center;
       color: red;
     }
   ```
  ## 不唯一鎖定(.)--> class:
-```html
+```css
     .center {
       text-align: center;
       color: red;
