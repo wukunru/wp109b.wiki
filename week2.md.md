@@ -4,7 +4,8 @@
 
 
 ```html
-圖檔: <!DOCTYPE html>
+圖檔: 
+<!DOCTYPE html>
 <html>
 <body>
 
@@ -18,7 +19,8 @@
 
 
 
-style: <!DOCTYPE html>
+style: 
+<!DOCTYPE html>
 <html>
 <body>
 
@@ -31,7 +33,8 @@ style: <!DOCTYPE html>
 </html>
 
 
-style background color: <!DOCTYPE html>
+style background color: 
+<!DOCTYPE html>
 <html>
 <body style="background-color:powderblue;">
 
@@ -44,7 +47,8 @@ style background color: <!DOCTYPE html>
 
 
 
-標頭:<!DOCTYPE html>
+標頭:
+<!DOCTYPE html>
 <html>
 <body>
 
@@ -56,7 +60,8 @@ style background color: <!DOCTYPE html>
 </html>
 
 
-引用: <!DOCTYPE html>
+引用: 
+<!DOCTYPE html>
 <html>
 <body>
 
@@ -96,7 +101,8 @@ p    {color: red;}
 </body>
 </html>
 
-框架粗細,顏色(padding):<!DOCTYPE html>
+框架粗細,顏色(padding):
+<!DOCTYPE html>
 <html>
 <head>
 <style>
@@ -118,10 +124,12 @@ p {
 </body>
 </html>
 
-Links:<a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a> 
+Links:
+<a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a> 
 
 
-圖片加超連結:<a href="default.asp">
+圖片加超連結:
+<a href="default.asp">
   <img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;">
 </a>
 
