@@ -2,9 +2,9 @@
 
 
 
-
+圖檔 
 ```html
-圖檔: 
+
 <!DOCTYPE html>
 <html>
 <body>
@@ -16,10 +16,11 @@
 
 </body>
 </html>
+```
 
 
-
-style: 
+#style 
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -31,9 +32,10 @@ style:
 
 </body>
 </html>
+```
 
-
-style background color: 
+#style background color
+```html
 <!DOCTYPE html>
 <html>
 <body style="background-color:powderblue;">
@@ -44,10 +46,11 @@ style background color:
 </body>
 </html>
 
+```
 
 
-
-標頭:
+#標頭
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -58,7 +61,7 @@ style background color:
 
 </body>
 </html>
-
+```
 
 引用: 
 <!DOCTYPE html>
@@ -182,6 +185,6 @@ bock & Inline:
 
 
 
-```
+
 
 
