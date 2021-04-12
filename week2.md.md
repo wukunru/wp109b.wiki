@@ -129,11 +129,21 @@ close to 5 million globally.
 </html>
 
 
-段落,空白:&nbsp;
-段落,分隔線:<hr/>
-段落,強制換行:<br/>
-段落,不格式化:<pre>
-
+段落,空白:```html
+&nbsp;
+```
+段落,分隔線:
+```html
+<hr/>
+```
+段落,強制換行:
+```html
+<br/>
+```
+段落,不格式化:
+```html
+<pre>
+```
 ## CSS color:
 ```html
 <!DOCTYPE html>
