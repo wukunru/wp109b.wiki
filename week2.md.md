@@ -77,5 +77,24 @@ close to 5 million globally.
 段落,分隔線:<hr/>
 段落,強制換行:<br/>
 段落,不格式化:<pre>
+
+CSS color:
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {background-color: powderblue;}
+h1   {color: blue;}
+p    {color: red;}
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
 ```
+
 
