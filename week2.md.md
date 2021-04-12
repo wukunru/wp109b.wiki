@@ -15,7 +15,9 @@
 </body>
 </html>
 
-```<!DOCTYPE html>
+
+
+style: <!DOCTYPE html>
 <html>
 <body>
 
