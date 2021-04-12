@@ -12,7 +12,10 @@
       color: red;
     }
 ```
-  
+   p {
+      text-align: center;
+      color: red;
+    }
   ## 比對(#)--> ip:
 ```css
     #para1 {
