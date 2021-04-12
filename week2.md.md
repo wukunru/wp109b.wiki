@@ -95,6 +95,29 @@ p    {color: red;}
 
 </body>
 </html>
+
+框架粗細,顏色(padding):<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  margin: 100px;
+  border: 20px solid powderblue;
+  padding:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+
 ```
 
 
