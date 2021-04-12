@@ -269,28 +269,33 @@ tr:nth-child(even) {
 
 
 ## List:
-  無序:
+  ## 無序:
+```html
     <ul>
       <li>Coffee</li>
       <li>Tea</li>
       <li>Milk</li>
     </ul>  
-  有序:
+```
+  ## 有序:
+```html
     <ol>
       <li>Coffee</li>
       <li>Tea</li>
       <li>Milk</li>
     </ol> 
-
+```
 
 
 ## bock & Inline:
-區塊:
+## 區塊:
+```html
 <div style="border: 1px solid black">Hello World</div>
-
+```
 ## 區塊(不換行):
+```html
 <span>Hello World</span>
-
+```
 
 
 
