@@ -56,6 +56,23 @@ style background color: <!DOCTYPE html>
 </html>
 
 
+引用: <!DOCTYPE html>
+<html>
+<body>
+
+<p>Here is a quote from WWF's website:</p>
+<blockquote cite="http://www.worldwildlife.org/who/index.html">
+For 50 years, WWF has been protecting the future of nature.
+The world's leading conservation organization,
+WWF works in 100 countries and is supported by
+1.2 million members in the United States and
+close to 5 million globally.
+</blockquote>
+
+</body>
+</html>
+
+
 段落,空白:&nbsp;
 段落,分隔線:<hr/>
 段落,強制換行:<br/>
