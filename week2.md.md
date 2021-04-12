@@ -153,6 +153,21 @@ tr:nth-child(even) {
   background-color: #dddddd;
 }
 
+
+List:
+  無序:
+    <ul>
+      <li>Coffee</li>
+      <li>Tea</li>
+      <li>Milk</li>
+    </ul>  
+  有序:
+    <ol>
+      <li>Coffee</li>
+      <li>Tea</li>
+      <li>Milk</li>
+    </ol> 
+
 ```
 
 
