@@ -121,6 +121,11 @@ p {
 Links:<a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a> 
 
 
+圖片加超連結:<a href="default.asp">
+  <img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;">
+</a>
+
+
 ```
 
 
