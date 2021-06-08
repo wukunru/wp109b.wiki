@@ -27,6 +27,13 @@
       color: red;
     }
 ```
+## CSS Group
+```css
+    h1, h2, p {
+  text-align: center;
+  color: red;
+}
+```
 
 
 
