@@ -185,7 +185,29 @@ p.four {
 </body>
 </html>
 ```
-## 
+## 連結
+```css
+(顏色變化)/* unvisited link */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+```
+
 
 
 
