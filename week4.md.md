@@ -66,11 +66,13 @@ span.c {
 ```
 ## Pseudo-classes
 ```css
-(句法)selector:pseudo-class {
+(句法)
+selector:pseudo-class {
   property: value;
 }
 
-(Anchor Pseudo-classes)/* unvisited link */
+(Anchor Pseudo-classes)
+/* unvisited link */
 a:link {
   color: #FF0000;
 }
