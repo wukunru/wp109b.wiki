@@ -44,7 +44,16 @@
 ```css
 (背景)<h1 style="background-color:Tomato;">Tomato</h1>
 (沒有背景)<h1 style="color:Tomato;">Tomato</h1>
+(邊框顏色)<h1 style="border:2px solid Tomato;">Hello World</h1>
 ```
+## 背景
+```css
+(圖片 透明度)div {
+  background-color: green;
+  opacity: 0.3;
+}
+()
+
 
 
 
