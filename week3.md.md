@@ -102,7 +102,7 @@ p.four {
 }
 ```
 
-##文字
+## 文字
 ```css
   [顏色]body {
     color: blue;
