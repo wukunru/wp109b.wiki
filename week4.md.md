@@ -29,3 +29,9 @@
   background: green;
 }
 ```
+## 清晰
+```css
+div {
+  clear: left;
+}
+```
