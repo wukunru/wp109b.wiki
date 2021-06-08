@@ -38,9 +38,13 @@
 ```css
 (/*......*/)
    html
-(!--..........-->)
+(<!--..........-->)
 ```
-
+## 顏色
+```css
+(背景)<h1 style="background-color:Tomato;">Tomato</h1>
+(沒有背景)<h1 style="color:Tomato;">Tomato</h1>
+```
 
 
 
