@@ -207,6 +207,33 @@ a:active {
   color: blue;
 }
 ```
+## 列表
+```css
+(Unordered)--> <ul>
+
+(Oldered)--> <ol>
+
+(背景顏色)ul {
+  list-style-image: url('sqpurple.gif');
+}
+```
+## 表格格式化
+```css
+(表格邊框)table, th, td {
+  border: 1px solid black;
+}
+
+(全寬表)table {
+  width: 100%;
+}
+
+(折疊表格邊框)table {
+  border-collapse: collapse;
+}
+
+```
+
+
 
 
 
