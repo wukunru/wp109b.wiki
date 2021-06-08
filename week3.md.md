@@ -80,6 +80,7 @@ p.hidden {border-style: hidden;}
 p.mix {border-style: dotted dashed solid double;}
 
 (寬度)
+
 p.one {
   border-style: solid;
   border-width: 5px;
@@ -99,8 +100,9 @@ p.four {
   border-style: dotted;
   border-width: thick;
 }
+```
 
-(文字)
+##文字
 ```css
   [顏色]body {
     color: blue;
