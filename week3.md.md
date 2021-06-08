@@ -232,6 +232,44 @@ a:active {
 }
 
 ```
+## 位置屬性
+```css
+(位置：靜態)div.static {
+  position: static;
+  border: 3px solid #73AD21;
+}
+
+(位置：相對)div.relative {
+  position: relative;
+  left: 30px;
+  border: 3px solid #73AD21;
+}
+
+(位置：固定)div.fixed {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  border: 3px solid #73AD21;
+}
+
+(位置：絕對)div.relative {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  border: 3px solid #73AD21;
+}
+
+div.absolute {
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 200px;
+  height: 100px;
+  border: 3px solid #73AD21;
+}
+```
+
 
 
 
