@@ -290,6 +290,28 @@ div.absolute {
   overflow: auto;
 }
 ```
+## 組合器
+```css
+後代選擇器（空格）
+div p {
+  background-color: yellow;
+}
+
+子選擇器 (>)
+div > p {
+  background-color: yellow;
+}
+
+相鄰兄弟選擇器 (+)
+div + p {
+  background-color: yellow;
+}
+
+一般同級選擇器 (~)
+div ~ p {
+  background-color: yellow;
+}
+```
 
 
 
