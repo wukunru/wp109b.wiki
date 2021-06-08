@@ -52,7 +52,110 @@
   background-color: green;
   opacity: 0.3;
 }
-()
+(圖片 影像)body {
+  background-image: url("paper.gif");
+}
+  [只有X軸重複]body {
+    background-image: url("gradient_bg.png");
+    background-repeat: repeat-x;
+  }
+  [不會重複]body {
+    background-image: url("img_tree.png");
+    background-repeat: no-repeat;
+  }
+```
+## 邊界
+```css
+(樣式)
+p.dotted {border-style: dotted;}
+p.dashed {border-style: dashed;}
+p.solid {border-style: solid;}
+p.double {border-style: double;}
+p.groove {border-style: groove;}
+p.ridge {border-style: ridge;}
+p.inset {border-style: inset;}
+p.outset {border-style: outset;}
+p.none {border-style: none;}
+p.hidden {border-style: hidden;}
+p.mix {border-style: dotted dashed solid double;}
+
+(寬度)
+p.one {
+  border-style: solid;
+  border-width: 5px;
+}
+
+p.two {
+  border-style: solid;
+  border-width: medium;
+}
+
+p.three {
+  border-style: dotted;
+  border-width: 2px;
+}
+
+p.four {
+  border-style: dotted;
+  border-width: thick;
+}
+
+(文字)
+```css
+  [顏色]body {
+    color: blue;
+  }
+
+  h1 {
+    color: green;
+  }
+
+  [左右對齊]h1 {
+    text-align: center;
+  }-->至中
+
+  h2 {
+    text-align: left;
+  }-->向左
+
+  h3 {
+    text-align: right;
+  }-->向右
+
+  [大小寫]p.uppercase {
+    text-transform: uppercase;
+  }-->全大寫
+
+  p.lowercase {
+    text-transform: lowercase;
+  }-->全小寫
+
+  p.capitalize {
+    text-transform: capitalize;
+  }-->開頭字母大寫
+
+  [段落空格]p {
+    text-indent: 50px;
+  }
+
+  [文字距離]h1 {
+    letter-spacing: 3px;
+  }
+
+  h2 {
+  letter-spacing: -3px;
+  }
+
+  [文字陰影]h1 {
+    text-shadow: 2px 2px;
+  }
+```
+
+
+
+
+
+
 
 
 
