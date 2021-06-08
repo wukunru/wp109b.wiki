@@ -269,6 +269,27 @@ div.absolute {
   border: 3px solid #73AD21;
 }
 ```
+## 溢出
+```css
+(溢出：可見)div {
+  width: 200px;
+  height: 50px;
+  background-color: #eee;
+  overflow: visible;
+}
+
+(溢出：隱藏)div {
+  overflow: hidden;
+}
+
+(溢出：滾動)div {
+  overflow: scroll;
+}
+
+(溢出：自動)div {
+  overflow: auto;
+}
+```
 
 
 
