@@ -27,5 +27,8 @@ document.getElementById("demo").innerHTML = "My First JavaScript";
 (函數類型)
 function myFunction() {
   document.getElementById("demo").innerHTML = "Paragraph changed.";
+
+(函數 另一個檔案)
+<script src="myScript.js"></script>
 ```
 ## 
