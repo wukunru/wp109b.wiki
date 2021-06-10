@@ -1,9 +1,9 @@
 ## 改內容
 ```JS
 <button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
-```
+
 令JavaScript can change HTML content = demo
-```JS
+
 1. document.getElementById("demo")
 --> <p id="demo">JavaScript can change HTML content.</p>
 2. document.getElementById("demo").innerHTML
