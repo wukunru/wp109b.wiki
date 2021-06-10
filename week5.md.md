@@ -23,6 +23,7 @@ file:///C:/code/wp109b/week5/jsHello.html(範例)
 <script>
 document.getElementById("demo").innerHTML = "My First JavaScript";
 </script>
+
 (函數類型)
 function myFunction() {
   document.getElementById("demo").innerHTML = "Paragraph changed.";
