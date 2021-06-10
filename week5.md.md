@@ -18,3 +18,9 @@ file:///C:/code/wp109b/week5/jsHello.html(範例)
 ```JS
 <button type="button" onclick="document.getElementById('demo').style.fontSize='35px'">Click Me!</button>
 ```
+## The <script> Tag
+```JS
+<script>
+document.getElementById("demo").innerHTML = "My First JavaScript";
+</script>
+```
