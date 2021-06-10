@@ -8,4 +8,5 @@
 --> "Hello!"
 4. document.getElementById("demo").innerHTML = "<a href="http://tw.youtube.com>"Youtube<a/>
 --> "<a href="http://tw.youtube.com>"Youtube<a/> (超連結)
+file:///C:/code/wp109b/week5/jsHello.html(範例)
 ```
