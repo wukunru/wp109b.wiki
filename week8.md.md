@@ -105,7 +105,7 @@ for (var i=2; i<=9; i++) {
 9 * 8 = 72
 9 * 9 = 81
 ```
-## forbreak continue
+## break continue
 ```js
 for (var i=1;i<=10;i++) {
     if (i == 3) continue;
@@ -120,7 +120,7 @@ i=5
 i=6
 i=7
 ```
-## forof
+## of
 ```js
 var a=[1,6,2,5,3,6,1];
 
@@ -136,7 +136,7 @@ o= 3
 o= 6
 o= 1
 ```
-## foreach
+## each
 ```js
 var a=[1,6,2,5,3,6,1];
 
@@ -152,4 +152,43 @@ a[4]=3
 a[5]=6
 a[6]=1
 ```
-## 
+## while
+```js
+var i=1;
+while (i<=10) {
+  console.log("i=", i);
+  i = i + 1;
+}
+-->
+i= 1
+i= 2
+i= 3
+i= 4
+i= 5
+i= 6
+i= 7
+i= 8
+i= 9
+i= 10
+```
+## sum
+```js
+var sum=0;
+var i=1;
+while (i<=10) {
+  sum = sum + i;
+  console.log("i=", i, " sum=", sum);
+  i = i + 1;
+}
+-->
+i= 1  sum= 1
+i= 2  sum= 3
+i= 3  sum= 6
+i= 4  sum= 10
+i= 5  sum= 15
+i= 6  sum= 21
+i= 7  sum= 28
+i= 8  sum= 36
+i= 9  sum= 45
+i= 10  sum= 55
+```
