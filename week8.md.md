@@ -105,7 +105,7 @@ for (var i=2; i<=9; i++) {
 9 * 8 = 72
 9 * 9 = 81
 ```
-## break continue
+## break continue (for)
 ```js
 for (var i=1;i<=10;i++) {
     if (i == 3) continue;
