@@ -105,3 +105,35 @@ for (var i=2; i<=9; i++) {
 9 * 8 = 72
 9 * 9 = 81
 ```
+## break continue
+```js
+for (var i=1;i<=10;i++) {
+    if (i == 3) continue;
+    if (i == 8) break;
+    console.log("i="+i);
+}
+-->
+i=1
+i=2
+i=4
+i=5
+i=6
+i=7
+```
+## of
+```js
+var a=[1,6,2,5,3,6,1];
+
+for (var o of a) {
+  console.log("o=", o);
+}
+-->
+o= 1
+o= 6
+o= 2
+o= 5
+o= 3
+o= 6
+o= 1
+```
+
