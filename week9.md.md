@@ -82,7 +82,7 @@ console.log("f5(sub,8)="+f5(sub,8));
 sub(8,5)=3
 f5(sub,8)=3
 ```
-## 微積分
+## 微積分(微分)
 ```
 function df(f, x) {
   var dx = 0.001;
@@ -102,7 +102,7 @@ df(x^2,2)=4.000999999999699
 df(x^2,2)=4.000999999999699       
 df(sin(x),pi/4)=0.7067535793015001
 ```
-## 微積分(integral)
+## 微積分(積分)
 ```
 function integral(f, a, b) {
   var dx = 0.001;
@@ -122,4 +122,51 @@ console.log('integral(sin(x),0,pi)='+integral(Math.sin,0,3.14159));
 -->
 integral(x^2,0,1)=0.33283350000000095
 integral(sin(x),0,pi)=1.9999999540411524
+```
+## map
+```
+var c = console;
+
+function map(f, a) {
+  var ma = [];
+  for (var i in a) {
+    ma.push(f(a[i]));
+  }
+  return ma;
+}
+
+function square(x) {
+  return x*x;
+}
+
+c.log("map(x^2, [3, 1, 5, 4, 2])="+map(square, [3,1,5,4,2]));
+c.log("map(sin(x), [3, 1, 5, 4, 2])="+map(Math.sin, [3,1,5,4,2]));
+-->
+var c = console;
+
+function map(f, a) {
+  var ma = [];
+  for (var i in a) {
+    ma.push(f(a[i]));
+  }
+  return ma;
+}
+
+function square(x) {
+  return x*x;
+}
+
+c.log("map(x^2, [3, 1, 5, 4, 2])="+map(square, [3,1,5,4,2]));
+c.log("map(sin(x), [3, 1, 5, 4, 2])="+map(Math.sin, [3,1,5,4,2]));
+```
+## run
+```
+function run(f, x) {
+  var fx = f(x);
+  console.log("f(x)="+fx);
+}
+
+run(Math.sin, Math.PI/4);
+-->
+f(x)=0.7071067811865475
 ```
