@@ -156,15 +156,17 @@ run(Math.sin, Math.PI/4);
 -->
 f(x)=0.7071067811865475
 ```
+```
 ccc = {name:'ccc',age:51}
-{name: "ccc", age: 51}
+-->{name: "ccc", age: 51}
 ccc
-{name: "ccc", age: 51}
+-->{name: "ccc", age: 51}
 ccc.age
-51
+-->51
 ccc.name
-"ccc"
+-->"ccc"
 snoopy={}
-{}
+-->{}
 snoopy.name='史努比'
-"史努比"
+-->"史努比"
+```
