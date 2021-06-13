@@ -1,4 +1,5 @@
 ## function
+*xxx
 ```
 // 第一種寫法，直接宣告函數
 function sub(a,b) {         
@@ -24,7 +25,7 @@ function max(a,b) {
     return b;
 }
 
-*var m = max(9,5);
+var m = max(9,5);
 console.log("max(9,5)="+m);
 -->
 max(9,5)=9
