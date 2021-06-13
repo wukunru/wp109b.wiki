@@ -170,4 +170,13 @@ snoopy={}
 -->{}
 snoopy.name='史努比'
 -->"史努比"
+snoopy.friend=[]
+-->[]
+snoopy
+-->{name: "史努比", age: 3, friend: Array(0)}
+snoopy.friend[0]=ccc
+-->{name: "ccc", age: 51}
+age: 51
+name: "ccc"
+
 ```
