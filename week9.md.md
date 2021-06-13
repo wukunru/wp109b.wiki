@@ -102,4 +102,24 @@ df(x^2,2)=4.000999999999699
 df(x^2,2)=4.000999999999699       
 df(sin(x),pi/4)=0.7067535793015001
 ```
-## 
+## 微積分(integral)
+```
+function integral(f, a, b) {
+  var dx = 0.001;
+  var area = 0.0;
+  for (var x=a; x<b; x=x+dx) {
+    area = area + f(x)*dx;
+  }
+  return area;
+}
+
+function square(x) {
+  return x*x;
+}
+
+console.log('integral(x^2,0,1)='+integral(square,0,1));
+console.log('integral(sin(x),0,pi)='+integral(Math.sin,0,3.14159));
+-->
+integral(x^2,0,1)=0.33283350000000095
+integral(sin(x),0,pi)=1.9999999540411524
+```
