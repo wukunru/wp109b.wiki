@@ -156,6 +156,7 @@ run(Math.sin, Math.PI/4);
 -->
 f(x)=0.7071067811865475
 ```
+## 物件範例
 ```
 ccc = {name:'ccc',age:51}
 -->{name: "ccc", age: 51}
