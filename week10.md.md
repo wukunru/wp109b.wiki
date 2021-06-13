@@ -1,5 +1,5 @@
 ## dlook
-```
+```js
 var e2c = { dog: '狗', cat: '貓', a: '一隻', chase: '追', eat: '吃' };
 
 function look (e) {
@@ -16,7 +16,7 @@ args= [ "dog" ]
 dog=狗
 ```
 ## json
-```
+```js
 var george = {
   'name': 'George',
   'age': 25,
@@ -45,7 +45,7 @@ george.friends:
     Mary is 28 years old!
 ```
 ## circle
-```
+```js
 var circle = {
   r:3, 
   area:function() {
@@ -60,4 +60,25 @@ console.log("circle.area()=", circle.area());
 circle.r= 3
 circle.area()= 28.259999999999998
 ```
-## (emoji)(emoji)(emoji)(emoji)
+## circleClass
+```js
+class Circle {
+  constructor(r) {
+    this.r = r
+  }
+  area() {
+    return 3.14*this.r*this.r;
+  }
+}
+
+var c1 = new Circle(1)
+console.log("c1.r=", c1.r);
+console.log("c1.area()=", c1.area());
+var c2 = new Circle(2)
+console.log("c2.area()=", c2.area());
+-->
+c1.r= 1
+c1.area()= 3.14
+c2.area()= 12.56
+```
+## 
