@@ -1,5 +1,5 @@
 ## function
-```
+```js
 // 第一種寫法，直接宣告函數
 function sub(a,b) {         
   return a-b;
@@ -16,7 +16,7 @@ add(3,5)= 8  sub(7,2)= 5
 
 ```
 ## max(function)
-```
+```js
 function max(a,b) {
   if (a>b)
     return a;
@@ -30,7 +30,7 @@ console.log("max(9,5)="+m);
 max(9,5)=9
 ```
 ## sum(function)
-```
+```js
 function sum(n) {
   var i=1, s=0;
   while (i<=n) {
@@ -52,7 +52,7 @@ i= 5 s= 15
 sum(5)=15
 ```
 ## modify(function)
-```
+```js
 function modify(num, array) {
   num = num + 1;
   array[0] = array[0] + 1;    
@@ -67,7 +67,7 @@ console.log("n=", n, " a=", a);
 n= 3  a= [ 4, 2, 1 ]
 ```
 ## fptr
-```
+```js
 function sub(a,b) {         
   return a-b;
 }
@@ -83,7 +83,7 @@ sub(8,5)=3
 f5(sub,8)=3
 ```
 ## 微積分(微分)
-```
+```js
 function df(f, x) {
   var dx = 0.001;
   var dy = f(x+dx) - f(x);
@@ -103,7 +103,7 @@ df(x^2,2)=4.000999999999699
 df(sin(x),pi/4)=0.7067535793015001
 ```
 ## 微積分(積分)
-```
+```js
 function integral(f, a, b) {
   var dx = 0.001;
   var area = 0.0;
@@ -124,7 +124,7 @@ integral(x^2,0,1)=0.33283350000000095
 integral(sin(x),0,pi)=1.9999999540411524
 ```
 ## map
-```
+```js
 var c = console;
 
 function map(f, a) {
@@ -146,7 +146,7 @@ map(x^2, [3, 1, 5, 4, 2])=9,1,25,16,4
 map(sin(x), [3, 1, 5, 4, 2])=0.1411200080598672,0.8414709848078965,-0.9589242746631385,-0.7568024953079282,0.9092974268256817
 ```
 ## run
-```
+```js
 function run(f, x) {
   var fx = f(x);
   console.log("f(x)="+fx);
@@ -181,7 +181,7 @@ name: "ccc"
 
 ```
 ## c2e(json)
-```
+```js
 var c2e = { '狗': 'dog' , '貓':'cat', '一隻': 'a', '這隻': 'the', '追': 'chase', '吃': 'eat' }
 
 function mt (c) {
@@ -203,7 +203,7 @@ Deno.args= [ "一隻", "狗", "追", "一隻", "貓" ]
 [ "a", "dog", "chase", "a", "cat" ]
 ```
 ## e2c(json)
-```
+```js
 var e2c = { dog: '狗', cat: '貓', a: '一隻', the: '這隻', chase: '追', eat: '吃' }
 
 function mt (e) {
