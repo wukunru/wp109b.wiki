@@ -180,3 +180,46 @@ age: 51
 name: "ccc"
 
 ```
+## c2e(json)
+```
+var c2e = { '狗': 'dog' , '貓':'cat', '一隻': 'a', '這隻': 'the', '追': 'chase', '吃': 'eat' }
+
+function mt (c) {
+  var e = []
+  for (let i in c) {
+    var cword = c[i]
+    var eword = c2e[cword]
+    e.push(eword)
+  }
+  return e
+}
+
+console.log('Deno.args=', Deno.args)
+var e = mt(Deno.args)
+console.log(e)
+-->
+(PS C:\code\wp\03-js\06-json> deno run c2e.js 一隻 狗 追 一隻 貓)
+Deno.args= [ "一隻", "狗", "追", "一隻", "貓" ]
+[ "a", "dog", "chase", "a", "cat" ]
+```
+## e2c(json)
+```
+var e2c = { dog: '狗', cat: '貓', a: '一隻', the: '這隻', chase: '追', eat: '吃' }
+
+function mt (e) {
+  var c = []
+  for (let i in e) {
+    var eword = e[i]
+    var cword = e2c[eword]
+    c.push(cword)
+  }
+  return c
+}
+
+console.log('Deno.args=', Deno.args)
+var c = mt(Deno.args)
+console.log(c)
+-->
+(PS C:\code\wp\03-js\06-json> deno run e2c.js a dog chase a cat )
+Deno.args= [ "a", "dog", "chase", "a", "cat" ]
+[ "一隻", "狗", "追", "一隻", "貓" ]
