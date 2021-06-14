@@ -10,6 +10,6 @@ var h = window.innerHeight
 ```
 ## location
 ```js
-ex:location.assign('http://www.youtube.com
+ex:location.assign('http://www.youtube.com)
 -->youtube網頁
 ```
