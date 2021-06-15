@@ -1,5 +1,5 @@
 ## localStorage
-```HTML
+```html
 if (localStorage.clickcount) {
   localStorage.clickcount = Number(localStorage.clickcount) + 1;
 } else {
