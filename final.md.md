@@ -1,4 +1,5 @@
 ## 留言板
+參考資料:https://ithelp.ithome.com.tw/articles/10236775
 ## 功能
 ```
 輸入文字後按提交 會顯示文字內容和送出時間
